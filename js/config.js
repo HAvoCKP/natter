@@ -1,4 +1,4 @@
-if(window.NatterNative)document.documentElement.classList.add("app");
+if(window.NatterNative||navigator.standalone||matchMedia("(max-width:600px)").matches)document.documentElement.classList.add("app");
 /* Firebase web config for KP's test project. Set to null for the offline demo. */
 window.NATTER_FB=window.NATTER_FB!==undefined?window.NATTER_FB:{
  apiKey:"AIzaSyD05iM1x1VvxwlhHwe7_sWJJfoDtEIEwBU",
